@@ -51,6 +51,11 @@
     <a href="https://stbhg5.tistory.com/1320">보다 세심하게 스테이징하고 커밋하기</a><br/>
     <a href="https://stbhg5.tistory.com/1323">커밋하기 애매한 변화 치워두기</a><br/>
     <a href="https://stbhg5.tistory.com/1327">커밋 수정하기</a><br/>
+    <a href="https://stbhg5.tistory.com/1330">과거의 커밋들을 수정, 삭제, 병합, 분할하기</a><br/>
+    <br/><br/>
+
+<h2><h2/>
+    <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
