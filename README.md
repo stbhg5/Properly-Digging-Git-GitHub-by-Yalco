@@ -54,8 +54,8 @@
     <a href="https://stbhg5.tistory.com/1330">과거의 커밋들을 수정, 삭제, 병합, 분할하기</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>8. 취소와 되돌리기 보다 깊이 알기<h2/>
+    <a href="https://stbhg5.tistory.com/1333">관리되지 않는 파일들 삭제하기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
