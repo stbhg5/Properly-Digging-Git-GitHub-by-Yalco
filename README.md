@@ -56,6 +56,12 @@
 
 <h2>8. 취소와 되돌리기 보다 깊이 알기<h2/>
     <a href="https://stbhg5.tistory.com/1333">관리되지 않는 파일들 삭제하기</a><br/>
+    <a href="https://stbhg5.tistory.com/1336">커밋하지 않은 변경사항 되돌리기</a><br/>
+    <a href="https://stbhg5.tistory.com/1337">reset 했어도 희망은 있다!</a><br/>
+    <br/><br/>
+
+<h2><h2/>
+    <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
