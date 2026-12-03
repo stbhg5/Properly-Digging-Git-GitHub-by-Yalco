@@ -60,8 +60,8 @@
     <a href="https://stbhg5.tistory.com/1337">reset 했어도 희망은 있다!</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>9. 태그<h2/>
+    <a href="https://stbhg5.tistory.com/1341">커밋에 태그 달기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
