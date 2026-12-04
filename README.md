@@ -62,6 +62,11 @@
 
 <h2>9. 태그<h2/>
     <a href="https://stbhg5.tistory.com/1341">커밋에 태그 달기</a><br/>
+    <a href="https://stbhg5.tistory.com/1344">원격의 태그와 릴리즈</a><br/>
+    <br/><br/>
+
+<h2><h2/>
+    <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
