@@ -65,8 +65,8 @@
     <a href="https://stbhg5.tistory.com/1344">원격의 태그와 릴리즈</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>10. Branch 보다 깊이 알기<h2/>
+    <a href="https://stbhg5.tistory.com/1346">Fast-Forward vs 3-Way Merge</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
