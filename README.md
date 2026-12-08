@@ -68,6 +68,11 @@
 <h2>10. Branch 보다 깊이 알기<h2/>
     <a href="https://stbhg5.tistory.com/1346">Fast-Forward vs 3-Way Merge</a><br/>
     <a href="https://stbhg5.tistory.com/1351">체리픽, 잔가지 옮기기, 마디 묶어 가져오기</a><br/>
+    <a href="https://stbhg5.tistory.com/1354">협업을 위한 브랜치 전략들</a><br/>
+    <br/><br/>
+
+<h2><h2/>
+    <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
