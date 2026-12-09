@@ -71,8 +71,8 @@
     <a href="https://stbhg5.tistory.com/1354">협업을 위한 브랜치 전략들</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>11. 분석하고 디버깅하기<h2/>
+    <a href="https://stbhg5.tistory.com/1356">log 더 자세히 알아보기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
