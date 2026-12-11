@@ -73,6 +73,7 @@
 
 <h2>11. 분석하고 디버깅하기<h2/>
     <a href="https://stbhg5.tistory.com/1356">log 더 자세히 알아보기</a><br/>
+    <a href="https://stbhg5.tistory.com/1359">차이 살펴보기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
