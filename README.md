@@ -75,6 +75,11 @@
     <a href="https://stbhg5.tistory.com/1356">log 더 자세히 알아보기</a><br/>
     <a href="https://stbhg5.tistory.com/1359">차이 살펴보기</a><br/>
     <a href="https://stbhg5.tistory.com/1360">누가 코딩했는지 알아내기</a><br/>
+    <a href="https://stbhg5.tistory.com/1364">오류가 발생한 시점 찾아내기</a><br/>
+    <br/><br/>
+
+<h2><h2/>
+    <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
