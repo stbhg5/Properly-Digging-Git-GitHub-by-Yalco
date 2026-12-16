@@ -78,8 +78,8 @@
     <a href="https://stbhg5.tistory.com/1364">오류가 발생한 시점 찾아내기</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>12. Git의 추가 기능들<h2/>
+    <a href="https://stbhg5.tistory.com/1366">Git Hook</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
