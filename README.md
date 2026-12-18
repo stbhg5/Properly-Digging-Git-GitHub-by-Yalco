@@ -83,7 +83,7 @@
     <a href="https://stbhg5.tistory.com/1369">worktree : 여러 브랜치 동시에 작업하기</a><br/>
     <br/><br/>
 
-<h2><h2/>
+<h2>13. GitHub 잘 사용하기<h2/>
     <a href=""></a><br/>
     <a href=""></a><br/>
     <br/><br/>
