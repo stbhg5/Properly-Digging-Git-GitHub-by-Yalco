@@ -86,6 +86,7 @@
 <h2>13. GitHub 잘 사용하기<h2/>
     <a href="https://stbhg5.tistory.com/1370">프로젝트와 폴더에 대한 문서</a><br/>
     <a href="https://stbhg5.tistory.com/1372">풀 리퀘스트</a><br/>
+    <a href="https://stbhg5.tistory.com/1374">이슈와 프로젝트</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
