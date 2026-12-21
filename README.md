@@ -87,7 +87,8 @@
     <a href="https://stbhg5.tistory.com/1370">프로젝트와 폴더에 대한 문서</a><br/>
     <a href="https://stbhg5.tistory.com/1372">풀 리퀘스트</a><br/>
     <a href="https://stbhg5.tistory.com/1374">이슈와 프로젝트</a><br/>
-    <a href=""></a><br/>
+    <a href="https://stbhg5.tistory.com/1376">오픈소스에 참여하기</a><br/>
+    <a href="https://stbhg5.tistory.com/1377">GitHub에 웹페이지 올리기</a><br/>
     <br/><br/>
 
 <h2><h2/>
