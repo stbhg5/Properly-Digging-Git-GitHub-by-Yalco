@@ -93,5 +93,6 @@
 
 <h2>14. GitHub 제대로 활용하기<h2/>
     <a href="https://stbhg5.tistory.com/1379">SSH로 접속하기</a><br/>
+    <a href="https://stbhg5.tistory.com/1381">GPG로 커밋에 사인하기</a><br/>
     <a href=""></a><br/>
     <br/><br/>
