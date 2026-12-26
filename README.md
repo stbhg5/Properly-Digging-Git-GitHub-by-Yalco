@@ -95,5 +95,5 @@
     <a href="https://stbhg5.tistory.com/1379">SSH로 접속하기</a><br/>
     <a href="https://stbhg5.tistory.com/1381">GPG로 커밋에 사인하기</a><br/>
     <a href="https://stbhg5.tistory.com/1384">GitHub Actions</a><br/>
-    <a href=""></a><br/>
+    <a href="https://stbhg5.tistory.com/1386">GitHub CLI</a><br/>
     <br/><br/>
